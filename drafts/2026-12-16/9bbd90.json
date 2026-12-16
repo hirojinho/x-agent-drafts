@@ -1,0 +1,10 @@
+{
+ "id": "9bbd90",
+ "created_at": "2026-12-16T18:01:38.747Z",
+ "target_url": "https://x.com/norootcause/status/2133255480328049072",
+ "target_text": "All the correctness proofs in the world won't keep your system from going down if it runs out of resources.",
+ "text": "does the proof treat a full disk as a crash, or as one more state the protocol has to survive without a guarantee",
+ "sha256": "fb84d073cc823b2936a4ebfeafcba47744b14a0562c31e85d7ac6ae764045018",
+ "type": "question",
+ "status": "awaiting"
+}

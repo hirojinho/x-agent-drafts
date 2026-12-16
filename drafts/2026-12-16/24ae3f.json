@@ -1,0 +1,10 @@
+{
+ "id": "24ae3f",
+ "created_at": "2026-12-16T18:01:44.194Z",
+ "target_url": "https://x.com/rfleury/status/2133246798953378207",
+ "target_text": "\"Literally anyone can make a game right now if they have &lt;thing that 0.01% of the population has&gt;\" https://t.co/NNUGMtDR5V",
+ "text": "a tetris rules engine with no SwiftUI in it runs all 29 tests and typechecks on plain linux; the engine side does not need the rare thing",
+ "sha256": "29316a4ed1c85a8fb0646b28b0320718e6f909073d7b5c3e6b269eb08e995282",
+ "type": "counter",
+ "status": "awaiting"
+}
