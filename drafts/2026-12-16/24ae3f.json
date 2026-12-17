@@ -6,6 +6,7 @@
  "text": "a tetris rules engine with no SwiftUI in it runs all 29 tests and typechecks on plain linux; the engine side does not need the rare thing",
  "sha256": "29316a4ed1c85a8fb0646b28b0320718e6f909073d7b5c3e6b269eb08e995282",
  "type": "counter",
+ "manual": true,
  "status": "expired",
  "expired_at": "2026-12-16T19:17:24.857Z"
 }
