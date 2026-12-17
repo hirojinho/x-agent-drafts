@@ -7,6 +7,8 @@
  "sha256": "65a6492f0465cf9ee4e781129d91a1587cf15fb9aff8a77ab939c280c53253a1",
  "type": "question",
  "manual": true,
- "status": "expired",
+ "status": "posted_by_hand",
+ "sent_at": "2026-12-17T20:03:33.000Z",
+ "reply_url": "https://x.com/RohjiiTechcw/status/2133654350262088025",
  "expired_at": "2026-12-17T20:09:03.086Z"
 }
