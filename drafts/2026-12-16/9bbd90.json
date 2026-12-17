@@ -6,5 +6,7 @@
  "text": "does the proof treat a full disk as a crash, or as one more state the protocol has to survive without a guarantee",
  "sha256": "fb84d073cc823b2936a4ebfeafcba47744b14a0562c31e85d7ac6ae764045018",
  "type": "question",
- "status": "sending"
+ "status": "failed",
+ "failed_at": "2026-12-16T18:51:05.356Z",
+ "error": "X API tweets: HTTP 403 (body not logged; confirmed not on X 2026-12-16)"
 }
