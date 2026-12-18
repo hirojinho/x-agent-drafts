@@ -1,0 +1,11 @@
+{
+ "id": "486d0e",
+ "created_at": "2026-12-18T18:03:11.821Z",
+ "target_url": "https://x.com/jorandirkgreef/status/2133978961936027706",
+ "target_text": "We have a saying at TigerBeetle:\n\n“When you have saturated a single CPU core, Grandma TigerBeetle will give you another…” https://t.co/LakhQz0Mxf",
+ "text": "the docs say extra nodes buy reliability, not throughput, so is Grandma's next core a second shard the client routes accounts to, or one replica stretched over two cores?",
+ "sha256": "21e17da897d3ba61988e08d6c2afc0be2a3533db800a67dcf21f8463c7e07f8a",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}

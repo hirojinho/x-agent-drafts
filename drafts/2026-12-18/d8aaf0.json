@@ -1,0 +1,11 @@
+{
+ "id": "d8aaf0",
+ "created_at": "2026-12-18T18:03:11.609Z",
+ "target_url": "https://x.com/vanlightly/status/2133979343286345774",
+ "target_text": "Here's a quick write-up of what I found when I ran #specular on Apache Kafka consumer group code. There's a lot of work to do!\n\nhttps://t.co/6gT5seRpSD",
+ "text": "how many of the 33 model-checking bugs came from the consumer group spec you had already written, and how many from the specs Specular derived itself?",
+ "sha256": "60a379c3a660bd6812efb3b1eba9d969675e20b7045f094f854c57fe929b8368",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}
