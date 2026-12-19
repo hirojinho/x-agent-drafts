@@ -1,0 +1,11 @@
+{
+ "id": "747474",
+ "created_at": "2026-12-19T22:01:21.175Z",
+ "target_url": "https://x.com/norootcause/status/2134381388380115228",
+ "target_text": "Is there a term for tools where the primary use cases of the tool no longer match its name? I’m talking about things like “pipe cleaners” and “duct tape”",
+ "text": "does the software case count too, like a staging environment that now serves production traffic, and at what point does the old name stop being wrong?",
+ "sha256": "49d19214b5934eefc359fe067f213a6db114c4ab643632c3dbab1810308a3ce6",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}
