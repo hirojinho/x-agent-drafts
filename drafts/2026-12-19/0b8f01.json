@@ -1,0 +1,11 @@
+{
+ "id": "0b8f01",
+ "created_at": "2026-12-19T18:02:53.397Z",
+ "target_url": "https://x.com/vanlightly/status/2134322647945167174",
+ "target_text": "Here's what I found when I ran #specular against Apache Iceberg core. There's lots of work to do! https://t.co/6LdRHe7Q4M",
+ "text": "For MC-30, would an UpdateRequirement on the branch head close the race, or does snapshot expiration have to check refs server-side?",
+ "sha256": "8c1442918deded69cb12bcabf04913f106404701220706e9c3cf19026087d3c2",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}

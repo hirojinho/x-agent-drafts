@@ -1,0 +1,11 @@
+{
+ "id": "1aa095",
+ "created_at": "2026-12-19T18:02:53.186Z",
+ "target_url": "https://x.com/eatonphil/status/2134322889226871202",
+ "target_text": "How well does your favorite database simplify a WHERE filter?\n\nhttps://t.co/Lu6mv9bxuw\n\npaywall has expired, give it a read https://t.co/nVAKjcinQA",
+ "text": "Does the DPLL(T) theory model NULLs? With a nullable x, does x = 1 OR x <> 1 stay a runtime filter instead of folding to TRUE?",
+ "sha256": "bd6527f0e3616a00135da8cf49cece27ba8f0da9cbf50b74bed2e577279d2f69",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}

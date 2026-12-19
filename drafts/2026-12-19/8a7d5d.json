@@ -1,0 +1,11 @@
+{
+ "id": "8a7d5d",
+ "created_at": "2026-12-19T18:02:52.751Z",
+ "target_url": "https://x.com/criccomini/status/2134346643730551055",
+ "target_text": "Trying out Specular on SlateDB. Wish me luck.",
+ "text": "Which slice are you giving it first: manifest updates between writer, reader and compactor, or the WAL flush path?",
+ "sha256": "116adec9c4ed283523f6d44bd9c6d89eb92cf7a774d814660f181ed1828e23ce",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}

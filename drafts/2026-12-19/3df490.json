@@ -1,0 +1,11 @@
+{
+ "id": "3df490",
+ "created_at": "2026-12-19T18:02:52.956Z",
+ "target_url": "https://x.com/TheGingerBill/status/2134336055491064293",
+ "target_text": "I am currently working on the Odin compiler so that a program built for Linux can... run on any Linux. Something I don't think any other language actually gives a damn about (at least not to this level). The trick is to make it work on a slightly older version.\n\nIf you build a",
+ "text": "The floor still varies by package: stat and fstat in core:sys/posix need glibc 2.33 and the C11 threads in core:c/libc need 2.28, so those packages cannot go below that yet.",
+ "sha256": "c77510e331afbafe60f18e61dba1992efd36612027f9e3fba716d85e3fd47132",
+ "type": "counter",
+ "manual": true,
+ "status": "awaiting"
+}
