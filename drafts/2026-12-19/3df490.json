@@ -7,5 +7,6 @@
  "sha256": "c77510e331afbafe60f18e61dba1992efd36612027f9e3fba716d85e3fd47132",
  "type": "counter",
  "manual": true,
- "status": "awaiting"
+ "status": "expired",
+ "expired_at": "2026-12-19T20:03:08.611Z"
 }
