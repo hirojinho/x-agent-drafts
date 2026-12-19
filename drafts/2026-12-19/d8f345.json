@@ -1,0 +1,11 @@
+{
+ "id": "d8f345",
+ "created_at": "2026-12-19T01:31:18.315Z",
+ "target_url": "https://x.com/norootcause/status/2134089885791514750",
+ "target_text": "I think the most human thing about AI is that you can ask it \"why did you just do that\", and it will provide you with a plausible-sounding explanation, but there may be no actual relationship between the given explanation and the actual reason. https://t.co/fctUSpTqCA",
+ "text": "Turpin et al. tested this in 2023: a cue that flips the answer changed the output, while the written reasoning never mentioned the cue. Would the same perturbation work on an agent trace, where each step is a tool call you can replay?",
+ "sha256": "3bc7fc645647dea1f0d5659ac884d7cb286b0601c6266d65d774a9e495bea3c2",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}
