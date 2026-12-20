@@ -1,0 +1,11 @@
+{
+ "id": "0809b8",
+ "created_at": "2026-12-20T18:02:11.252Z",
+ "target_url": "https://x.com/vanlightly/status/2134695505305477473",
+ "target_text": "The Specular results for Debezium are in, and it ain't pretty (none have been pretty so far). We've got: 50 new, 21 partially known, and 11 known (unfixed in main). Some data loss, data skipping, isolation level downgrades, etc, working on my write-up now.",
+ "text": "How many of the 50 new reproduce on stock Debezium defaults, and how many need a particular config or source?",
+ "sha256": "a3c54e36e60bdd4e174d4158c14909ab95992b33f2713614caa184d6904f8319",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}

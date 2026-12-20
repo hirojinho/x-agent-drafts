@@ -1,0 +1,11 @@
+{
+ "id": "d19779",
+ "created_at": "2026-12-20T18:02:10.844Z",
+ "target_url": "https://x.com/TheGingerBill/status/2134708400688709972",
+ "target_text": "I want to make developing for Linux \"just work\", because it bloody fucking doesn't currently, regardless of which language you use.\n\nAnd by \"just work\", I mean to the extent that you can build one executable and it runs on virtually any distro (with nothing bundled).\n\nWhat I've https://t.co/HCfJKX69fS",
+ "text": "Which loader does the Alpine run use? A glibc-linked binary normally needs ld-linux, and Alpine only ships ld-musl, so is the prototype static?",
+ "sha256": "86a8a8c1625d9fae93f7fe01bec2061197bc6189bfcdb9fdeb886a3f821fee06",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}
