@@ -7,5 +7,6 @@
  "sha256": "5f6a7c1ac63de9b28f249ffc9b99b29d2d3a7cd214848dda3c4c01c99d4bd1ac",
  "type": "question",
  "manual": true,
- "status": "awaiting"
+ "status": "expired",
+ "expired_at": "2026-12-20T00:03:08.329Z"
 }
