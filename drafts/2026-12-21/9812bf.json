@@ -1,0 +1,11 @@
+{
+ "id": "9812bf",
+ "created_at": "2026-12-21T22:01:20.843Z",
+ "target_url": "https://x.com/FranckPachot/status/2135117237547839503",
+ "target_text": "vCPU, vCore, and PostgreSQL parallel workers\nhttps://t.co/LVrtGf59Hx",
+ "text": "did the same sweep on a Cobalt family like Dpsv7 give twice the speedup per vCore, where each vCore is a whole physical core?",
+ "sha256": "bc84129c2b49334b0e3332a1990ef77eef09cd94d6c8bdcab409d42cbaae35c9",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}
