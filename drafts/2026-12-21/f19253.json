@@ -1,0 +1,11 @@
+{
+ "id": "f19253",
+ "created_at": "2026-12-21T17:01:14.677Z",
+ "target_url": "https://x.com/muratdemirbas/status/2135040495042908285",
+ "target_text": "[new blog post]\n\nSpecular: Push-Button Model Checking of Real-World Systems\n\nhttps://t.co/ebB9OHeI4D",
+ "text": "In push-button mode, what still has to be written by hand: the spec, or the harness around it?",
+ "sha256": "213bb75a92ba6024e95b758c29dd6f80aa375df0dbfbc1b61bdbdfeea8b9f889",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}

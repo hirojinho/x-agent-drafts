@@ -1,0 +1,11 @@
+{
+ "id": "ef0bfd",
+ "created_at": "2026-12-21T17:01:15.152Z",
+ "target_url": "https://x.com/lefticus/status/2135050678582092187",
+ "target_text": "Ep 564 - Using `using` \nhttps://t.co/5g4ZQ5DElY https://t.co/y3YZjh4Rgz",
+ "text": "does the episode get into using std::swap inside a function, so unqualified swap still picks up ADL overloads?",
+ "sha256": "22ee24abd7dac71d07957109a16e46a665f9779d5adb825cee50edb1a368fd5b",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}

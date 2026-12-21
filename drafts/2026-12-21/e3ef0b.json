@@ -1,0 +1,11 @@
+{
+ "id": "e3ef0b",
+ "created_at": "2026-12-21T17:01:14.905Z",
+ "target_url": "https://x.com/MarcJBrooker/status/2135044368440439140",
+ "target_text": "Nice overview of the Specular paper from Murat. The ablations answer a ton of questions people have about these techniques (yes, they find bugs; no, they don’t only use the model checker to confirm bugs) https://t.co/9sn3yRzvOZ",
+ "text": "Do the ablations separate bugs the model checker finds on its own from bugs tests already found and it only confirms?",
+ "sha256": "90c101265820ab7d14fd04012df05ae4011e6ca1cc07ef8ebea386b4e77dce6b",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}
