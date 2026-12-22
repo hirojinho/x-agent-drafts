@@ -3,7 +3,7 @@
 This repo is public. Nothing from ~/projects/x-agent, and no credentials.
 
 - `stats/latest.json` and `stats/experiments.md`: daily public stats of @RohjiiTechcw (followers, post ids, types,
-  views, likes, slots posted or skipped in the last 24h, reposts on/off, growth verdict, experiments), pushed after
+  views, likes, threads (type "thread" with thread_posts) and diagrams (image: true), slots posted or skipped in the last 24h, reposts on/off, growth verdict, experiments), pushed after
   08:50 BRT. Only what X already shows publicly. Reply drafts are off since 2026-12-21.
 
 - `drafts/YYYY-MM-DD/<id>.json` (UTC date of created_at), written by the ThinkPad:

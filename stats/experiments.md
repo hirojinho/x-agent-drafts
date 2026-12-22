@@ -1,7 +1,7 @@
 # x-agent experiments
 
-One change at a time, started by the weekly review only when the account is flat, kept after a week only if the account is growing. Numbers: followers and median views per original over the 7 days before the date.
+One change at a time, started when growth is not up, judged after at least 3 days and 8 posts measured at 24h: kept if their median 24h views beat the baseline (the last 12 posts before it) by 20% or followers grew.
 
-| id | variable | change | start | end | result | followers at start | median views at start | followers at end | median views at end |
+| id | variable | change | start | end | result | followers at start | median 24h views before | followers at end | median 24h views during |
 |---|---|---|---|---|---|---|---|---|---|
 | none yet | | | | | | | | | |

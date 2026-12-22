@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:21:04Z",
+ "generated_at": "2026-12-22T13:47:30Z",
  "account": "RohjiiTechcw",
  "followers": [
   {
@@ -65,7 +65,12 @@
  },
  "reposts": "on",
  "current_experiment": null,
- "last_24h_slots": [],
+ "last_24h_slots": [
+  {
+   "slot": "2026-12-22-morning-2",
+   "status": "posted"
+  }
+ ],
  "posts_last_30_days": [
   {
    "id": "2131491885600444846",
@@ -113,7 +118,8 @@
    "type": "decision",
    "views": 2,
    "likes": 0,
-   "measured_after_hours": 72
+   "measured_after_hours": 72,
+   "image": true
   },
   {
    "id": "2132808339021087055",
@@ -121,7 +127,8 @@
    "type": "observation",
    "views": 4,
    "likes": 0,
-   "measured_after_hours": 72
+   "measured_after_hours": 72,
+   "image": true
   },
   {
    "id": "2133186196540973210",
@@ -129,7 +136,8 @@
    "type": "question",
    "views": 3,
    "likes": 0,
-   "measured_after_hours": 72
+   "measured_after_hours": 72,
+   "image": true
   },
   {
    "id": "2133555903169270190",
@@ -167,6 +175,14 @@
    "id": "2135051422052077960",
    "posted_at": "2026-12-22T12:00:27Z",
    "type": "repost"
+  },
+  {
+   "id": "2135369893713215786",
+   "posted_at": "2026-12-22T13:40:30Z",
+   "type": "commentary",
+   "views": null,
+   "likes": null,
+   "measured_after_hours": null
   }
  ]
 }
