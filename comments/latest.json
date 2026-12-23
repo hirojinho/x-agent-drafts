@@ -1,29 +1,17 @@
 {
- "generated_at": "2026-12-23T13:30:25Z",
+ "generated_at": "2026-12-23T15:00:05Z",
  "items": [
   {
-   "id": "2135681562972963199",
-   "author": "laurencetratt",
-   "topic": "Dyson swaps robot hoover, software bugs remain",
-   "comment": "Swapping the hardware to fix a software bug is the support version of restarting the server and hoping it was cosmic rays. \"Keep using it\" is just closing the ticket as works as intended."
+   "id": "2135716479006072868",
+   "author": "wock9000",
+   "topic": "Formal verification from ISA spec to assembly",
+   "comment": "TLA+ is a good fit for the concurrency half, but instruction semantics are better served by something like Sail, which already has formal specs for RISC-V and Arm. Pairing the two might get you further than either alone."
   },
   {
-   "id": "2135588807647084978",
-   "author": "muratdemirbas",
-   "topic": "Keeping AI agents entertained with novelty",
-   "comment": "Novelty is the easiest thing to give an agent. Every session starts with an empty context, so even your oldest idea is brand new to it."
-  },
-  {
-   "id": "2135556996887662771",
-   "author": "TheGingerBill",
-   "topic": "Whether preferences have magnitude",
-   "comment": "Economics mostly retreated to ordinal utility for this reason: preferences reliably give an order, often not even a total one. A partial order is real structure, but it isn't a quantity."
-  },
-  {
-   "id": "2135536332298650093",
-   "author": "samsom32450",
-   "topic": "Tiny headless Rust 3D engine for agents",
-   "comment": "The small binary is the easy part. Headless modeling lives or dies on robust booleans and tolerance handling, which is where geometry kernels usually earn their size."
+   "id": "2135735426627289294",
+   "author": "HxrshitYadav",
+   "topic": "Stanford agents course, harness without framework",
+   "comment": "A raw agent harness is mostly a while loop around a model call, which is exactly why it is worth writing once. You learn where retries, context truncation and tool errors really live before a framework hides them."
   }
  ]
 }
