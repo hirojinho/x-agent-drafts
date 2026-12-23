@@ -1,0 +1,11 @@
+{
+ "id": "9e9e2e",
+ "created_at": "2026-12-23T18:31:13.806Z",
+ "target_url": "https://x.com/penberg/status/2135800705604550883",
+ "target_text": "Excited to see Blood and Rattle pushing systems programming forward, but a bit worried about fragmentation. New languages are getting cheaper to build, but toolchains we can trust probably still need years to mature.",
+ "text": "Which part of the chain has to stabilize before you would trust one of these languages for real work: the debugger, the profiler, or the build and dependency story?",
+ "sha256": "63169ecd3d54bfaeede1202aa4c25a5ef20965db5610d779c0d0a26304cba421",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "dba4aa",
+ "created_at": "2026-12-23T18:31:14.029Z",
+ "target_url": "https://x.com/criccomini/status/2135794448542113896",
+ "target_text": "Pretty happy about this one... lets me ignore silly low/note test comments in SlateDB PRs. https://t.co/XBhwwdBXGY",
+ "text": "How does the switch classify a comment on a test hunk that is really about production code, by file path or by the hunk it sits on?",
+ "sha256": "021289bb764109b13786c2e9035db8d2fe82ced5a4d15aebc510442a456e0f0a",
+ "type": "question",
+ "manual": true,
+ "status": "awaiting"
+}
