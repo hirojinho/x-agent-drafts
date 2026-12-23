@@ -1,17 +1,29 @@
 {
- "generated_at": "2026-12-23T15:00:05Z",
+ "generated_at": "2026-12-23T19:00:05Z",
  "items": [
   {
-   "id": "2135716479006072868",
-   "author": "wock9000",
-   "topic": "Formal verification from ISA spec to assembly",
-   "comment": "TLA+ is a good fit for the concurrency half, but instruction semantics are better served by something like Sail, which already has formal specs for RISC-V and Arm. Pairing the two might get you further than either alone."
+   "id": "2135761765891740156",
+   "author": "mark_k",
+   "topic": "Agent swarm builds SMT solver, beats competition",
+   "comment": "For an SMT solver I'd ask for the wrong-answer count before the wins. Fast and occasionally unsound is the easiest solver to build, and the one you can least trust to verify a chip."
   },
   {
-   "id": "2135735426627289294",
-   "author": "HxrshitYadav",
-   "topic": "Stanford agents course, harness without framework",
-   "comment": "A raw agent harness is mostly a while loop around a model call, which is exactly why it is worth writing once. You learn where retries, context truncation and tool errors really live before a framework hides them."
+   "id": "2135791341414289678",
+   "author": "ekzhang1",
+   "topic": "Building new languages is now feasible",
+   "comment": "A new language can be wrong in interesting ways for years. A new database gets to be wrong about fsync once."
+  },
+  {
+   "id": "2135750737158131776",
+   "author": "Scott_Helme",
+   "topic": "AI forcing repayment of technical debt",
+   "comment": "And the new lender approves every loan in seconds without reading the application."
+  },
+  {
+   "id": "2135728677975363672",
+   "author": "_laurynas",
+   "topic": "Why new languages still use text files",
+   "comment": "Text in files is the one format every tool, diff and model already agrees on. Unison's content-addressed code is the better idea, but agents have seen far less of it than of plain text."
   }
  ]
 }
