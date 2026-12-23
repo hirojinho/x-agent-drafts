@@ -7,5 +7,9 @@
  "sha256": "63169ecd3d54bfaeede1202aa4c25a5ef20965db5610d779c0d0a26304cba421",
  "type": "question",
  "manual": true,
- "status": "sending"
+ "status": "sent",
+ "sent_at": "2026-12-23T19:27:36.509Z",
+ "reply_url": "https://x.com/RohjiiTechcw/status/2135819412980502613",
+ "failed_at": "2026-12-23T19:27:12.966Z",
+ "error": "Browser send unconfirmed: not in the account's recent tweets. Check the account before retrying"
 }
