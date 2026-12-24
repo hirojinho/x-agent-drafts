@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:50:28Z",
+ "generated_at": "2026-12-24T11:50:43Z",
  "account": "RohjiiTechcw",
  "followers": [
   {
@@ -53,6 +53,10 @@
   {
    "date": "2026-12-23",
    "followers": 7
+  },
+  {
+   "date": "2026-12-24",
+   "followers": 7
   }
  ],
  "growth": {
@@ -63,33 +67,15 @@
   "follower_change_last_7d": 0,
   "follower_change_prev_7d": null,
   "median_views_last_7d": 2,
-  "median_views_prev_7d": 2.0,
-  "measured_originals_last_7d": 5,
-  "measured_originals_prev_7d": 4
+  "median_views_prev_7d": 2,
+  "measured_originals_last_7d": 7,
+  "measured_originals_prev_7d": 5
  },
  "reposts": "on",
  "current_experiment": null,
  "last_24h_slots": [
   {
-   "slot": "2026-12-22-afternoon-1",
-   "status": "posted"
-  },
-  {
-   "slot": "2026-12-22-afternoon-2",
-   "status": "skipped",
-   "reason": "rejected by the editor"
-  },
-  {
-   "slot": "2026-12-22-evening-1",
-   "status": "skipped",
-   "reason": "rejected by the editor"
-  },
-  {
-   "slot": "2026-12-22-evening-2",
-   "status": "posted"
-  },
-  {
-   "slot": "2026-12-22-morning-2",
+   "slot": "2026-12-23-morning-1",
    "status": "posted"
   }
  ],
@@ -189,9 +175,9 @@
    "id": "2134806426304270597",
    "posted_at": "2026-12-21T00:21:29Z",
    "type": "decision",
-   "views": 3,
+   "views": 5,
    "likes": 0,
-   "measured_after_hours": 24
+   "measured_after_hours": 72
   },
   {
    "id": "2135051422052077960",
@@ -202,17 +188,17 @@
    "id": "2135369893713215786",
    "posted_at": "2026-12-22T13:40:30Z",
    "type": "commentary",
-   "views": 2,
+   "views": 6,
    "likes": 0,
-   "measured_after_hours": 2
+   "measured_after_hours": 24
   },
   {
    "id": "2135432834588270721",
    "posted_at": "2026-12-22T17:50:37Z",
    "type": "thread",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "measured_after_hours": 2,
+   "measured_after_hours": 24,
    "thread_posts": 2,
    "image": true
   },
@@ -220,9 +206,129 @@
    "id": "2135525939488452711",
    "posted_at": "2026-12-23T00:00:34Z",
    "type": "commentary",
+   "views": 4,
+   "likes": 0,
+   "measured_after_hours": 24
+  },
+  {
+   "id": "2135714697638715572",
+   "posted_at": "2026-12-23T12:30:38Z",
+   "type": "paper",
    "views": 2,
    "likes": 0,
    "measured_after_hours": 2
+  },
+  {
+   "id": "2135815292735648125",
+   "posted_at": "2026-12-23T19:10:35Z",
+   "type": "original",
+   "views": 3,
+   "likes": 0,
+   "measured_after_hours": 2
   }
- ]
+ ],
+ "suggested_comments_last_30_days": {
+  "suggested": 18,
+  "posted": 14,
+  "items": [
+   {
+    "post_id": "2135570852095664208",
+    "reply_id": "2135726930913788334",
+    "posted_at": "2026-12-23T13:19:14.000Z",
+    "views": 1,
+    "likes": 0
+   },
+   {
+    "post_id": "2135671208490270788",
+    "reply_id": "2135727093811929127",
+    "posted_at": "2026-12-23T13:19:53.000Z",
+    "views": 2,
+    "likes": 0
+   },
+   {
+    "post_id": "2135660501799493891",
+    "reply_id": "2135726971594182780",
+    "posted_at": "2026-12-23T13:19:24.000Z",
+    "views": 0,
+    "likes": 0
+   },
+   {
+    "post_id": "2135567629322797210",
+    "reply_id": "2135727182995746839",
+    "posted_at": "2026-12-23T13:20:14.000Z",
+    "views": 0,
+    "likes": 0
+   },
+   {
+    "post_id": "2135691924925210685",
+    "reply_id": "2135727009666142289",
+    "posted_at": "2026-12-23T13:19:33.000Z",
+    "views": 0,
+    "likes": 0
+   },
+   {
+    "post_id": "2135657439689134444",
+    "reply_id": "2135726898693222784",
+    "posted_at": "2026-12-23T13:19:07.000Z",
+    "views": 13,
+    "likes": 0
+   },
+   {
+    "post_id": "2135654277624525150",
+    "reply_id": "2135727123583148335",
+    "posted_at": "2026-12-23T13:20:00.000Z",
+    "views": 0,
+    "likes": 0
+   },
+   {
+    "post_id": "2135723207277830168",
+    "reply_id": "2135727147788771439",
+    "posted_at": "2026-12-23T13:20:06.000Z",
+    "views": 1,
+    "likes": 0
+   },
+   {
+    "post_id": "2135681562972963199",
+    "reply_id": "2135730299140993350",
+    "posted_at": "2026-12-23T13:32:37.000Z",
+    "views": 0,
+    "likes": 0
+   },
+   {
+    "post_id": "2135588807647084978",
+    "reply_id": "2135730256073941236",
+    "posted_at": "2026-12-23T13:32:27.000Z",
+    "views": 0,
+    "likes": 0
+   },
+   {
+    "post_id": "2135556996887662771",
+    "reply_id": "2135730141850632219",
+    "posted_at": "2026-12-23T13:32:00.000Z",
+    "views": 0,
+    "likes": 0
+   },
+   {
+    "post_id": "2135536332298650093",
+    "reply_id": "2135730337338573058",
+    "posted_at": "2026-12-23T13:32:47.000Z",
+    "views": 0,
+    "likes": 0
+   },
+   {
+    "post_id": "2135716479006072868",
+    "reply_id": "2135756736153706856",
+    "posted_at": "2026-12-23T15:17:40.000Z",
+    "views": 0,
+    "likes": 0
+   },
+   {
+    "post_id": "2135735426627289294",
+    "reply_id": "2135756670630568221",
+    "posted_at": "2026-12-23T15:17:25.000Z",
+    "views": 0,
+    "likes": 0
+   }
+  ]
+ }
 }
