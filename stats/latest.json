@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:50:43Z",
+ "generated_at": "2026-12-26T11:50:43Z",
  "account": "RohjiiTechcw",
  "followers": [
   {
@@ -67,13 +67,13 @@
   "verdict": "growing",
   "followers_now": 7,
   "followers_7d_ago": 7,
-  "followers_14d_ago": null,
+  "followers_14d_ago": 7,
   "follower_change_last_7d": 0,
-  "follower_change_prev_7d": null,
+  "follower_change_prev_7d": 0,
   "median_views_last_7d": 3.0,
-  "median_views_prev_7d": 2.0,
+  "median_views_prev_7d": 2,
   "measured_originals_last_7d": 8,
-  "measured_originals_prev_7d": 6
+  "measured_originals_prev_7d": 7
  },
  "reposts": "on",
  "current_experiment": null,
@@ -189,7 +189,7 @@
    "type": "commentary",
    "views": 6,
    "likes": 0,
-   "measured_after_hours": 24
+   "measured_after_hours": 72
   },
   {
    "id": "2135432834588270721",
@@ -197,7 +197,7 @@
    "type": "thread",
    "views": 1,
    "likes": 0,
-   "measured_after_hours": 24,
+   "measured_after_hours": 72,
    "thread_posts": 2,
    "image": true
   },
@@ -207,7 +207,7 @@
    "type": "commentary",
    "views": 4,
    "likes": 0,
-   "measured_after_hours": 24
+   "measured_after_hours": 72
   },
   {
    "id": "2135714697638715572",
@@ -229,9 +229,9 @@
    "id": "2136077959551488289",
    "posted_at": "2026-12-24T12:34:18Z",
    "type": "original",
-   "views": 2,
+   "views": 3,
    "likes": 0,
-   "measured_after_hours": 2
+   "measured_after_hours": 24
   }
  ],
  "suggested_comments_last_30_days": {
